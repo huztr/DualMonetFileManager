@@ -9,10 +9,12 @@
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203%20Monet-4F6354?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![APK Size](https://img.shields.io/badge/Release%20APK-3.49%20MB%20Single--DEX-2E7D32?style=flat-square)](https://github.com/huztr/DualMonetFileManager/releases/latest)
 [![Release](https://img.shields.io/github/v/release/huztr/DualMonetFileManager?style=flat-square&color=4F6354&label=Release)](https://github.com/huztr/DualMonetFileManager/releases/latest)
+[![Built with Gemini](https://img.shields.io/badge/Built%20with-Gemini%20Agent-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![License](https://img.shields.io/badge/License-MIT-A2D0AB?style=flat-square&labelColor=1B3624)](LICENSE)
 
 <p>
-  <b>现代 Material 3 莫奈动态取色 × MT 风格双栏高效操控 × APK 逆向与独立翻译插件生态</b>
+  <b>现代 Material 3 莫奈动态取色 × MT 风格双栏高效操控 × APK 逆向与独立翻译插件生态</b><br/>
+  <sub>🤖 本项目由 <b>Google Gemini（Gemini Agent）</b> 开发构建，由 <a href="https://github.com/huztr">@huztr</a> 策划维护与实机验证</sub>
 </p>
 
 <p>
@@ -23,6 +25,7 @@
   <a href="#-压缩包与-apk-逆向工具箱">逆向工具箱</a> ·
   <a href="#-独立插件仓库">插件库</a> ·
   <a href="#-安装与本地构建">构建</a> ·
+  <a href="#-贡献者">贡献者</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
 
@@ -243,6 +246,31 @@ $env:JAVA_HOME='D:\jdk-21'
 <summary><b>没有 Root 也能访问 Android/data 吗？</b></summary>
 <p>可以。支持免 Root 的 SAF 分包授权，也支持通过系统无线调试激活 Shizuku 后全局访问。</p>
 </details>
+
+---
+
+## 👥 贡献者
+
+本项目核心代码、UI 设计实现、APK/DEX/ARSC 逆向工具箱、性能优化与独立插件体系均由 **Google Gemini（Gemini Agent）** 开发完成。
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://github.com/huztr">
+        <img src="https://github.com/huztr.png?size=80" width="64" height="64" alt="@huztr"/><br/>
+        <b>@huztr</b>
+      </a><br/>
+      <sub>项目发起人 &amp; 维护者</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/gemini-code-assist">
+        <img src="https://avatars.githubusercontent.com/u/200291788?v=4" width="64" height="64" alt="Gemini Agent"/><br/>
+        <b>Gemini Agent</b>
+      </a><br/>
+      <sub>Google Gemini 核心开发</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

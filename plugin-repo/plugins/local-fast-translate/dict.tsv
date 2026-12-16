@@ -1,0 +1,1564 @@
+ok	确定
+okay	好的
+cancel	取消
+confirm	确认
+yes	是
+no	否
+close	关闭
+done	完成
+finish	完成
+finished	已完成
+next	下一步
+next step	下一步
+previous	上一步
+back	返回
+return	返回
+exit	退出
+quit	退出
+continue	继续
+skip	跳过
+skip all	全部跳过
+retry	重试
+try again	请重试
+reload	重新加载
+refresh	刷新
+refreshing	正在刷新
+pull to refresh	下拉刷新
+release to refresh	释放刷新
+loading	加载中
+please wait	请稍候
+waiting	等待中
+processing	处理中
+preparing	准备中
+initializing	初始化中
+connecting	连接中
+connected	已连接
+disconnected	已断开
+disconnect	断开连接
+connect	连接
+reconnect	重新连接
+submit	提交
+send	发送
+sending	正在发送
+sent	已发送
+receive	接收
+received	已接收
+save	保存
+saving	正在保存
+saved	已保存
+save as	另存为
+save all	全部保存
+discard	放弃
+discard changes	放弃更改
+apply	应用
+applied	已应用
+reset	重置
+restore	恢复
+restore defaults	恢复默认设置
+undo	撤销
+redo	重做
+edit	编辑
+modify	修改
+change	更改
+update	更新
+updating	正在更新
+updated	已更新
+upgrade	升级
+check for updates	检查更新
+up to date	已是最新版本
+new version available	发现新版本
+download	下载
+downloading	正在下载
+downloaded	已下载
+download failed	下载失败
+download complete	下载完成
+download completed	下载完成
+upload	上传
+uploading	正在上传
+uploaded	已上传
+upload failed	上传失败
+install	安装
+installing	正在安装
+installed	已安装
+install failed	安装失败
+uninstall	卸载
+uninstalling	正在卸载
+uninstalled	已卸载
+open	打开
+open with	打开方式
+open file	打开文件
+open folder	打开文件夹
+open link	打开链接
+open in browser	在浏览器中打开
+view	查看
+preview	预览
+details	详情
+info	信息
+information	信息
+about	关于
+about app	关于应用
+help	帮助
+help and feedback	帮助与反馈
+feedback	反馈
+support	支持
+contact us	联系我们
+faq	常见问题
+tutorial	教程
+guide	使用指南
+tips	提示
+tip	提示
+notice	注意
+note	备注
+warning	警告
+caution	小心
+error	错误
+failed	失败
+failure	失败
+success	成功
+succeeded	成功
+successful	成功
+completed	已完成
+complete	完成
+pending	等待中
+in progress	进行中
+paused	已暂停
+pause	暂停
+resume	继续
+start	开始
+stop	停止
+stopped	已停止
+running	运行中
+enabled	已启用
+disabled	已禁用
+enable	启用
+disable	禁用
+on	开
+off	关
+auto	自动
+automatic	自动
+manual	手动
+default	默认
+custom	自定义
+none	无
+all	全部
+select	选择
+selected	已选择
+select all	全选
+deselect all	取消全选
+invert selection	反选
+clear	清除
+clear all	全部清除
+clear cache	清除缓存
+clear history	清除历史记录
+clear data	清除数据
+clean	清理
+cleanup	清理
+delete	删除
+delete all	全部删除
+deleted	已删除
+remove	移除
+removed	已移除
+erase	擦除
+move	移动
+move to	移动到
+moved	已移动
+copy	复制
+copy to	复制到
+copied	已复制
+copied to clipboard	已复制到剪贴板
+copy link	复制链接
+copy path	复制路径
+cut	剪切
+paste	粘贴
+rename	重命名
+duplicate	复制副本
+create	创建
+new	新建
+new file	新建文件
+new folder	新建文件夹
+add	添加
+added	已添加
+append	追加
+insert	插入
+replace	替换
+replace all	全部替换
+find	查找
+find and replace	查找与替换
+search	搜索
+searching	正在搜索
+search results	搜索结果
+no results	无结果
+no results found	未找到结果
+no data	暂无数据
+no files	暂无文件
+no items	暂无项目
+empty	空
+filter	过滤
+sort	排序
+sort by	排序方式
+name	名称
+title	标题
+size	大小
+type	类型
+date	日期
+time	时间
+last modified	修改时间
+created	创建时间
+path	路径
+location	位置
+directory	目录
+folder	文件夹
+file	文件
+files	文件
+folders	文件夹
+document	文档
+documents	文档
+image	图片
+images	图片
+photo	照片
+photos	照片
+picture	图片
+pictures	图片
+video	视频
+videos	视频
+audio	音频
+music	音乐
+sound	声音
+sounds	声音
+voice	语音
+record	录制
+recording	录音中
+archive	压缩包
+compress	压缩
+compressing	正在压缩
+extract	解压
+extract all	全部解压
+extracting	正在解压
+unzip	解压
+package	安装包
+app	应用
+apps	应用
+application	应用程序
+applications	应用程序
+system	系统
+storage	存储
+internal storage	内部存储
+external storage	外部存储
+sd card	SD 卡
+memory	内存
+ram	运行内存
+cache	缓存
+trash	回收站
+recycle bin	回收站
+backup	备份
+backup and restore	备份与恢复
+export	导出
+exported	已导出
+import	导入
+imported	已导入
+share	分享
+share to	分享到
+forward	转发
+reply	回复
+comment	评论
+comments	评论
+like	点赞
+favorite	收藏
+favorites	收藏夹
+bookmark	书签
+bookmarks	书签
+pin	置顶
+unpin	取消置顶
+star	标星
+tag	标签
+tags	标签
+category	分类
+categories	分类
+group	分组
+groups	分组
+list	列表
+grid	网格
+compact	紧凑
+layout	布局
+view mode	查看方式
+full screen	全屏
+fullscreen	全屏
+zoom in	放大
+zoom out	缩小
+rotate	旋转
+crop	裁剪
+print	打印
+scan	扫描
+qr code	二维码
+home	首页
+discover	发现
+explore	探索
+trending	热门
+recommended	推荐
+recent	最近
+recently used	最近使用
+history	历史记录
+downloads	下载管理
+library	媒体库
+profile	个人资料
+me	我的
+mine	我的
+account	账号
+accounts	账号
+user	用户
+username	用户名
+nickname	昵称
+avatar	头像
+email	邮箱
+email address	邮箱地址
+phone	手机号
+phone number	手机号码
+password	密码
+old password	旧密码
+new password	新密码
+confirm password	确认密码
+forgot password	忘记密码
+verification code	验证码
+captcha	图形验证码
+sign in	登录
+log in	登录
+login	登录
+logging in	正在登录
+login failed	登录失败
+login successful	登录成功
+sign out	退出登录
+log out	退出登录
+logout	退出登录
+sign up	注册
+register	注册
+create account	创建账号
+delete account	注销账号
+verify	验证
+verified	已验证
+unverified	未验证
+activate	激活
+activated	已激活
+activation	激活
+license	许可证
+subscription	订阅
+subscribe	订阅
+unsubscribe	取消订阅
+premium	高级版
+pro	专业版
+vip	会员
+free	免费
+purchase	购买
+buy	购买
+buy now	立即购买
+pay	支付
+payment	支付
+order	订单
+orders	订单
+price	价格
+settings	设置
+setting	设置
+preferences	偏好设置
+options	选项
+general	通用
+advanced	高级
+basic	基础
+appearance	外观
+display	显示
+theme	主题
+dark mode	深色模式
+light mode	浅色模式
+follow system	跟随系统
+color	颜色
+colors	颜色
+font	字体
+font size	字体大小
+language	语言
+languages	语言
+region	地区
+country	国家/地区
+timezone	时区
+notification	通知
+notifications	通知
+alerts	提醒
+reminder	提醒
+reminders	提醒
+alarm	闹钟
+vibration	震动
+vibrate	震动
+ringtone	铃声
+volume	音量
+mute	静音
+unmute	取消静音
+brightness	亮度
+privacy	隐私
+privacy policy	隐私政策
+terms of service	服务条款
+terms of use	使用条款
+user agreement	用户协议
+agree	同意
+disagree	不同意
+accept	接受
+decline	拒绝
+reject	拒绝
+allow	允许
+allow all	全部允许
+deny	拒绝
+block	屏蔽
+unblock	取消屏蔽
+report	举报
+security	安全
+permission	权限
+permissions	权限
+no permission	无权限
+permission denied	权限被拒绝
+permission required	需要权限
+grant permission	授予权限
+go to settings	前往设置
+location service	定位服务
+camera	相机
+microphone	麦克风
+contacts	联系人
+calendar	日历
+call logs	通话记录
+sms	短信
+phone state	电话状态
+nearby devices	附近设备
+battery	电池
+battery optimization	电池优化
+power saving	省电模式
+background	后台
+auto start	自启动
+floating window	悬浮窗
+accessibility	无障碍
+developer options	开发者选项
+debug	调试
+debug mode	调试模式
+log	日志
+logs	日志
+network	网络
+internet	互联网
+no network	无网络
+no internet connection	无网络连接
+network error	网络错误
+network unavailable	网络不可用
+connection failed	连接失败
+connection timed out	连接超时
+timeout	超时
+request failed	请求失败
+server	服务器
+servers	服务器
+server error	服务器错误
+proxy	代理
+vpn	VPN
+wifi	Wi-Fi
+wi-fi	Wi-Fi
+mobile data	移动数据
+bluetooth	蓝牙
+hotspot	热点
+airplane mode	飞行模式
+speed	速度
+latency	延迟
+ping	延迟
+status	状态
+online	在线
+offline	离线
+active	活跃
+inactive	未激活
+available	可用
+unavailable	不可用
+unknown	未知
+other	其他
+others	其他
+more	更多
+more options	更多选项
+less	收起
+expand	展开
+collapse	折叠
+show	显示
+show all	显示全部
+show more	显示更多
+hide	隐藏
+visible	可见
+hidden	已隐藏
+lock	锁定
+unlock	解锁
+locked	已锁定
+unlocked	已解锁
+encrypt	加密
+decrypt	解密
+encrypted	已加密
+signature	签名
+signed	已签名
+unsigned	未签名
+checksum	校验和
+hash	哈希
+version	版本
+version name	版本名称
+version code	版本号
+build	构建
+author	作者
+developer	开发者
+website	官网
+official website	官方网站
+source code	源代码
+open source	开源
+open source licenses	开源许可
+changelog	更新日志
+what's new	更新内容
+copywriting	文案
+translate	翻译
+translating	正在翻译
+translation	翻译
+translation mode	翻译模式
+dictionary	字典
+engine	引擎
+source language	来源语言
+target language	目标语言
+auto detect	自动检测
+chinese	中文
+simplified chinese	简体中文
+traditional chinese	繁体中文
+english	英语
+japanese	日语
+korean	韩语
+russian	俄语
+french	法语
+german	德语
+spanish	西班牙语
+text	文本
+code	代码
+line	行
+lines	行
+column	列
+character	字符
+characters	字符
+word	词
+words	词
+encoding	编码
+format	格式
+syntax	语法
+highlight	高亮
+word wrap	自动换行
+read only	只读
+writable	可写
+modified	已修改
+unsaved changes	未保存的更改
+play	播放
+playing	播放中
+play all	全部播放
+next track	下一曲
+previous track	上一曲
+shuffle	随机播放
+repeat	循环播放
+repeat one	单曲循环
+repeat all	列表循环
+playlist	播放列表
+queue	播放队列
+album	专辑
+artist	歌手
+duration	时长
+playback speed	播放速度
+subtitle	字幕
+subtitles	副标题
+quality	画质
+resolution	分辨率
+mute audio	静音
+fast forward	快进
+rewind	快退
+today	今天
+yesterday	昨天
+tomorrow	明天
+now	刚刚
+just now	刚刚
+second	秒
+seconds	秒
+minute	分钟
+minutes	分钟
+hour	小时
+hours	小时
+day	天
+days	天
+week	周
+weeks	周
+month	月
+months	月
+year	年
+years	年
+always	始终
+never	从不
+once	仅一次
+only this time	仅这一次
+while using the app	仅在使用应用期间
+sync	同步
+syncing	正在同步
+synced	已同步
+sync failed	同步失败
+cloud	云端
+local	本地
+device	设备
+devices	设备
+this device	此设备
+model	型号
+brand	品牌
+android version	Android 版本
+total	总计
+used	已用
+remaining	剩余
+progress	进度
+count	数量
+index	索引
+key	键
+value	值
+content	内容
+description	描述
+message	消息
+messages	消息
+chat	聊天
+inbox	收件箱
+draft	草稿
+drafts	草稿箱
+map	地图
+address	地址
+url	网址
+link	链接
+links	链接
+browser	浏览器
+page	页面
+tab	标签页
+tabs	标签页
+window	窗口
+menu	菜单
+toolbar	工具栏
+sidebar	侧边栏
+shortcut	快捷方式
+widget	小组件
+plugin	插件
+plugins	插件
+extension	扩展
+extensions	扩展
+tool	工具
+tools	工具
+feature	功能
+features	功能
+service	服务
+services	服务
+mode	模式
+style	样式
+icon	图标
+icons	图标
+badge	角标
+animation	动画
+animations	动画
+performance	性能
+stability	稳定性
+compatibility	兼容性
+invalid	无效
+expired	已过期
+already exists	已存在
+not found	未找到
+not supported	不支持
+unsupported	不支持
+too large	过大
+too short	过短
+too long	过长
+required	必填
+optional	可选
+experimental	实验性
+beta	测试版
+stable	稳定版
+this device has been activated	此设备已激活
+check activation status on device	请在设备上检查激活状态
+the app may not work properly	应用可能无法正常运行
+go to settings to modify permissions	请前往设置修改权限
+are you sure you want to abandon the content you are editing	确定要放弃当前正在编辑的内容吗
+are you sure you want to exit	确定要退出吗
+are you sure you want to delete	确定要删除吗
+are you sure you want to continue	确定要继续吗
+are you sure	确定吗
+press again to exit	再按一次退出
+click again to exit	再点一次退出
+current location is unavailable	当前位置不可用
+cannot open or download	无法打开或下载
+download address is	下载地址为
+operation failed	操作失败
+operation successful	操作成功
+operation cancelled	操作已取消
+operation completed	操作已完成
+save failed	保存失败
+saved successfully	保存成功
+deleted successfully	删除成功
+delete failed	删除失败
+copied successfully	复制成功
+renamed successfully	重命名成功
+created successfully	创建成功
+access denied	访问被拒绝
+file not found	文件不存在
+folder not found	文件夹不存在
+insufficient storage	存储空间不足
+not enough space	空间不足
+invalid input	输入无效
+invalid format	格式无效
+invalid password	密码错误
+wrong password	密码错误
+coming soon	敬请期待
+under development	开发中
+no more data	没有更多数据
+load more	加载更多
+loading failed	加载失败
+tap to retry	点击重试
+click to retry	点击重试
+pull up to load more	上拉加载更多
+release to load more	释放加载更多
+you also need to turn on	你还需要开启
+in the	在
+check	检查
+modify permissions	修改权限
+abandon	放弃
+editing	编辑中
+current	当前
+to	到
+from	从
+with	与
+without	无
+and	和
+or	或
+for	用于
+of	的
+on device	在设备上
+get started	立即开始
+welcome	欢迎
+welcome back	欢迎回来
+learn more	了解更多
+got it	知道了
+i know	我知道了
+understand	明白了
+close app	关闭应用
+restart	重启
+restart required	需要重启
+reboot	重启
+shutdown	关机
+sleep	休眠
+wake up	唤醒
+import from file	从文件导入
+export to file	导出到文件
+copy error	复制错误
+view details	查看详情
+ignore	忽略
+ignore all	全部忽略
+overwrite	覆盖
+overwrite all	全部覆盖
+keep both	保留两者
+merge	合并
+split	拆分
+convert	转换
+converting	正在转换
+converted	已转换
+extracting files	正在解压文件
+compressing files	正在压缩文件
+calculating	正在计算
+scanning	正在扫描
+searching files	正在搜索文件
+all files	全部文件
+all apps	全部应用
+user apps	用户应用
+system apps	系统应用
+app info	应用信息
+launch	启动
+force stop	强行停止
+data	数据
+package name	包名
+target sdk	目标 SDK
+min sdk	最低 SDK
+apk file	APK 文件
+split apk	分包 APK
+install directly	直接安装
+convert to apk	转换为 APK
+inspect	检视
+decompile	反编译
+recompile	回编译
+string pool	字串池
+resource	资源
+resources	资源
+class	类
+classes	类
+method	方法
+methods	方法
+field	字段
+fields	字段
+constant	常量
+constants	常量
+project	工程
+temporary project	临时工程
+save project	保存工程
+reset project	重设工程
+compile options	编译选项
+remove debug info	去除调试信息
+auto sign	自动签名
+create backup	创建备份
+backup created	已创建备份
+signature verified	签名校验通过
+unpacked	未加固
+packed	已加固
+dismiss	关闭
+got it thanks	好的，谢谢
+learn	了解
+more info	更多信息
+less info	收起信息
+read more	阅读更多
+see all	查看全部
+see more	查看更多
+view all	查看全部
+view more	查看更多
+show less	收起
+back to top	返回顶部
+scroll to top	滚动到顶部
+scroll down	向下滚动
+swipe left	向左滑动
+swipe right	向右滑动
+swipe up	向上滑动
+swipe down	向下滑动
+tap here	点击这里
+double tap	双击
+long press	长按
+drag and drop	拖放
+pinch to zoom	双指缩放
+drawer	抽屉菜单
+bottom sheet	底部弹窗
+dialog	对话框
+popup	弹窗
+tooltip	提示
+banner	横幅
+card	卡片
+divider	分割线
+chip	标签
+switch	开关
+checkbox	复选框
+radio button	单选框
+slider	滑块
+progress bar	进度条
+spinner	加载圈
+search bar	搜索栏
+navigation bar	导航栏
+status bar	状态栏
+action bar	操作栏
+floating action button	悬浮按钮
+grid view	网格视图
+list view	列表视图
+detail view	详情视图
+split view	分栏视图
+dual pane	双栏
+single pane	单栏
+landscape	横屏
+portrait	竖屏
+auto rotate	自动旋转
+screen orientation	屏幕方向
+keep screen on	保持屏幕常亮
+immersive mode	沉浸模式
+edge to edge	全面屏适配
+dynamic color	动态取色
+material you	莫奈取色
+wallpaper	壁纸
+home screen	主屏幕
+lock screen	锁屏
+theme color	主题色
+accent color	强调色
+primary color	主色调
+background color	背景色
+foreground color	前景色
+text color	文字颜色
+transparency	透明度
+opacity	不透明度
+blur	模糊
+gaussian blur	高斯模糊
+corner radius	圆角半径
+rounded corners	圆角
+padding	内边距
+margin	外边距
+spacing	间距
+density	密度
+scale	缩放比例
+bold	粗体
+italic	斜体
+underline	下划线
+strikethrough	删除线
+align left	左对齐
+align center	居中对齐
+align right	右对齐
+line spacing	行间距
+letter spacing	字间距
+typeface	字体
+monospace	等宽字体
+root directory	根目录
+parent directory	上级目录
+current directory	当前目录
+target directory	目标目录
+destination	目标路径
+source	源文件
+source folder	源文件夹
+target folder	目标文件夹
+file name	文件名
+folder name	文件夹名
+file extension	文件扩展名
+file size	文件大小
+file type	文件类型
+mime type	MIME 类型
+owner	所有者
+group name	所属组
+symlink	符号链接
+symbolic link	符号链接
+hard link	硬链接
+shortcut created	已创建快捷方式
+mount	挂载
+unmount	卸载
+read write	读写
+executable	可执行
+hidden files	隐藏文件
+show hidden files	显示隐藏文件
+hide hidden files	隐藏点文件
+empty folder	空文件夹
+subfolders	子文件夹
+include subfolders	包含子文件夹
+batch rename	批量重命名
+compare	对比
+folder compare	目录对比
+file compare	文件对比
+identical	完全一致
+different	有差异
+newer	较新
+older	较旧
+larger	较大
+smaller	较小
+compress to	压缩到
+extract to	解压到
+extract here	解压到当前目录
+extract to subfolder	解压到独立文件夹
+compression level	压缩级别
+store	仅存储
+fastest	最快
+maximum	最大压缩
+ultra	极限压缩
+split archive	分卷压缩包
+encrypted archive	加密压缩包
+enter password	请输入密码
+incorrect password	密码不正确
+corrupted file	文件已损坏
+checksum mismatch	校验和不匹配
+verify checksum	校验哈希值
+calculating size	正在计算大小
+free space	可用空间
+available storage	可用存储空间
+low storage	存储空间不足
+storage permission	存储权限
+all files access	所有文件访问权限
+grant access	授予访问权限
+authorize	授权
+authorized	已授权
+unauthorized	未授权
+revoke	撤销
+revoked	已撤销
+apk	安装包
+apks	分包集合
+manifest	清单文件
+android manifest	清单文件
+activity	活动页
+activities	活动页
+receiver	广播接收器
+broadcast receiver	广播接收器
+content provider	内容提供者
+intent	意图
+intent filter	意图过滤器
+metadata	元数据
+uses permission	声明权限
+certificate	证书
+fingerprint	指纹
+serial number	序列号
+issuer	签发者
+subject	持有者
+valid from	生效时间
+valid until	过期时间
+algorithm	算法
+public key	公钥
+private key	私钥
+keystore	密钥库
+sign apk	APK 签名
+verify signature	校验签名
+signature scheme	签名方案
+debuggable	可调试
+release	正式版
+obfuscated	已混淆
+deobfuscate	反混淆
+disassemble	反汇编
+assemble	汇编
+smali	Smali 代码
+java source	Java 源码
+dex file	DEX 字节码
+multidex	多 DEX
+resource id	资源 ID
+resource name	资源名称
+string resources	字符串资源
+arsc editor	ARSC 资源编辑器
+axml editor	AXML 编辑器
+hex editor	十六进制编辑器
+text editor	文本编辑器
+code editor	代码编辑器
+find next	查找下一个
+find previous	查找上一个
+match case	区分大小写
+whole word	全字匹配
+regular expression	正则表达式
+go to line	跳转到行
+line number	行号
+read only mode	只读模式
+root access	Root 权限
+shell command	Shell 命令
+adb	ADB 调试
+shizuku	Shizuku 服务
+dhizuku	Dhizuku 设备所有者
+device owner	设备所有者
+silent install	静默安装
+downgrade	降级安装
+allow downgrade	允许降级安装
+replace existing	覆盖安装
+grant all permissions	授予全部运行时权限
+system app	系统应用
+user app	用户应用
+disabled app	已停用应用
+extract apk	提取安装包
+clear app data	清除应用数据
+app details	应用详情
+volume up	增大音量
+volume down	降低音量
+brightness up	调高亮度
+brightness down	调低亮度
+seek forward	快进
+seek backward	快退
+replay	重播
+loop	循环
+sleep timer	定时关闭
+equalizer	均衡器
+bass boost	低音增强
+lyrics	歌词
+show lyrics	显示歌词
+hide lyrics	隐藏歌词
+aspect ratio	画面比例
+fit to screen	适应屏幕
+fill screen	铺满屏幕
+original size	原始尺寸
+frame rate	帧率
+bitrate	码率
+codec	编码器
+hardware acceleration	硬件加速
+software decoding	软件解码
+picture in picture	画中画
+background play	后台播放
+mini player	迷你播放器
+slideshow	幻灯片播放
+wallpaper set	已设为壁纸
+set as wallpaper	设为壁纸
+image info	图片信息
+dimensions	分辨率
+width	宽度
+height	高度
+camera model	相机型号
+taken on	拍摄时间
+mirror	镜像翻转
+flip horizontal	水平翻转
+flip vertical	垂直翻转
+filter effect	滤镜效果
+saturation	饱和度
+contrast	对比度
+exposure	曝光
+sharpness	锐度
+game mode	游戏模式
+performance mode	性能模式
+balanced mode	均衡模式
+battery saver	省电模式
+ultra battery saver	超级省电
+fps	帧率
+high refresh rate	高刷新率
+graphics	画质
+low	低
+medium	中
+high	高
+very high	极高
+smooth	流畅
+hd	高清
+full hd	全高清
+2k	超清 2K
+4k	超清 4K
+anti aliasing	抗锯齿
+shadows	阴影
+textures	纹理
+render quality	渲染质量
+vibration feedback	震动反馈
+haptic feedback	触感反馈
+sound effects	音效
+background music	背景音乐
+voice chat	语音聊天
+push to talk	按键说话
+matchmaking	匹配中
+lobby	大厅
+inventory	背包
+equipment	装备
+upgrade level	升级
+achievements	成就
+leaderboard	排行榜
+daily rewards	每日奖励
+claim	领取
+claimed	已领取
+reward	奖励
+score	得分
+high score	最高分
+level	等级
+experience	经验值
+energy	体力
+coins	金币
+gems	宝石
+diamonds	钻石
+restart game	重新开始
+quit game	退出游戏
+save and quit	保存并退出
+controls	控制设置
+sensitivity	灵敏度
+invert y axis	反转 Y 轴
+cpu	处理器
+gpu	图形处理器
+temperature	温度
+charging	充电中
+fast charging	快速充电
+fully charged	已充满
+battery level	电池电量
+two factor authentication	双重验证
+biometric authentication	生物识别验证
+fingerprint unlock	指纹解锁
+face unlock	人脸解锁
+pin code	PIN 码
+pattern lock	图案密码
+passkey	通行密钥
+security question	密保问题
+bind phone	绑定手机
+bind email	绑定邮箱
+change password	修改密码
+reset password	重置密码
+confirm new password	确认新密码
+passwords do not match	两次输入的密码不一致
+password too short	密码长度过短
+weak password	密码强度较弱
+strong password	高强度密码
+session expired	登录已过期，请重新登录
+token expired	令牌已过期
+unauthorized access	未授权访问
+account banned	账号已被封禁
+account suspended	账号已暂停使用
+guest mode	游客模式
+switch account	切换账号
+add account	添加账号
+remove account	移除账号
+sync now	立即同步
+auto sync	自动同步
+last synced	上次同步
+cloud backup	云备份
+local backup	本地备份
+restore from backup	从备份恢复
+clear cookies	清除 Cookie
+incognito mode	无痕模式
+private browsing	隐私浏览
+do not track	请勿追踪
+personalized ads	个性化广告
+telemetry	诊断与遥测数据
+crash reports	崩溃报告
+usage statistics	使用统计
+send message	发送消息
+type a message	输入消息…
+voice message	语音消息
+hold to talk	按住说话
+release to send	松开发送
+slide up to cancel	上滑取消
+typing	正在输入…
+delivered	已送达
+read	已读
+unread	未读
+mark as read	标为已读
+mark all as read	全部标为已读
+mute notifications	静音通知
+unmute notifications	开启通知
+do not disturb	勿扰模式
+follow	关注
+following	已关注
+followers	粉丝
+unfollow	取消关注
+friends	好友
+add friend	添加好友
+friend request	好友请求
+accept request	同意请求
+block user	拉黑用户
+report user	举报用户
+report content	举报内容
+mention	提及
+repost	转发
+bookmark added	已添加到书签
+bookmark removed	已取消书签
+share link	分享链接
+invite friends	邀请好友
+copy invite code	复制邀请码
+cart	购物车
+shopping cart	购物车
+add to cart	加入购物车
+checkout	去结算
+subtotal	小计
+discount	优惠
+coupon	优惠券
+promo code	优惠码
+total amount	总金额
+free trial	免费试用
+monthly	按月订阅
+yearly	按年订阅
+annual	年度
+lifetime	永久会员
+auto renew	自动续费
+cancel subscription	取消订阅
+restore purchases	恢复购买
+purchase successful	购买成功
+purchase failed	购买失败
+payment cancelled	已取消支付
+refund	退款
+invoice	发票
+receipt	收据
+in stock	有货
+out of stock	缺货
+shipping address	收货地址
+track order	物流追踪
+new tab	新建标签页
+close tab	关闭标签页
+close all tabs	关闭全部标签页
+desktop site	桌面版网站
+request desktop site	请求桌面版网站
+find in page	页内查找
+add to bookmarks	添加书签
+add to home screen	添加到桌面
+download link	下载链接
+download image	保存图片
+copy image address	复制图片地址
+page not found	页面不存在
+ssl error	安全证书错误
+certificate invalid	证书无效
+javascript	JavaScript 脚本
+user agent	User-Agent 标识
+ad blocker	广告拦截
+reader mode	阅读模式
+api key	API 密钥
+endpoint	接口地址
+endpoint url	接口 URL
+test connection	测试连接
+connection successful	连接成功
+rate limit exceeded	请求过于频繁，请稍后再试
+quota exceeded	配额已用尽
+bad request	请求参数错误
+forbidden	禁止访问
+not implemented	暂未实现
+service unavailable	服务暂不可用
+bad gateway	网关错误
+gateway timeout	网关超时
+retrying	正在重试…
+upload complete	上传完成
+upload progress	上传进度
+download progress	下载进度
+paused by user	用户已暂停
+waiting for wifi	正在等待 Wi-Fi 连接
+cellular download warning	当前使用移动网络，是否继续下载
+glossary	术语表
+custom dictionary	自定义字典
+placeholder	占位符
+check placeholders	占位符检查
+batch translate	批量翻译
+auto translate	自动翻译
+retranslate	重新翻译
+are you sure you want to delete this file	确定要删除此文件吗
+are you sure you want to delete selected items	确定要删除所选项目吗
+this action cannot be undone	此操作无法撤销
+unsaved changes will be lost	未保存的更改将会丢失
+do you want to save changes	是否保存更改
+please select at least one item	请至少选择一项
+please enter a valid name	请输入有效的名称
+name cannot be empty	名称不能为空
+file already exists	文件已存在
+overwrite existing file	覆盖现有文件
+failed to open file	打开文件失败
+failed to read file	读取文件失败
+failed to write file	写入文件失败
+failed to save file	保存文件失败
+failed to delete file	删除文件失败
+failed to copy file	复制文件失败
+failed to move file	移动文件失败
+failed to rename file	重命名失败
+failed to create folder	创建文件夹失败
+no application found to open this file	未找到可打开此文件的应用
+please check your network connection	请检查网络连接
+something went wrong	出错了，请稍后重试
+an unknown error occurred	发生未知错误
+please try again later	请稍后再试
+operation in progress	操作进行中
+please do not close the app	请勿关闭应用
+do not show again	不再提示
+don't ask again	不再询问
+remember my choice	记住我的选择
+open system settings	打开系统设置
+permission required to continue	需要授予权限才能继续
+restart app to take effect	重启应用后生效
+changes saved	更改已保存
+settings reset to default	已恢复默认设置
+cache cleared	缓存已清除
+successfully exported	导出成功
+successfully imported	导入成功
+check your input and try again	请检查输入后重试
+no matching items found	未找到匹配项目
+tap to select	点击选择
+select a folder	选择文件夹
+select a file	选择文件
+save to downloads	保存到下载目录
+create a new folder	新建文件夹
+rename file	重命名文件
+delete permanently	永久删除
+move to trash	移至回收站
+restore from trash	从回收站恢复
+empty trash	清空回收站
+items selected	项已选择
+all items selected	已全选
+sort by name	按名称排序
+sort by size	按大小排序
+sort by date	按时间排序
+sort by type	按类型排序
+ascending	升序
+descending	降序
+folders first	文件夹优先
+preview unavailable	暂不支持预览
+file is too large to preview	文件过大，无法预览
+loading preview	正在加载预览…
+monday	星期一
+tuesday	星期二
+wednesday	星期三
+thursday	星期四
+friday	星期五
+saturday	星期六
+sunday	星期日
+january	一月
+february	二月
+march	三月
+april	四月
+may	五月
+june	六月
+july	七月
+august	八月
+september	九月
+october	十月
+november	十一月
+december	十二月
+this week	本周
+last week	上周
+this month	本月
+last month	上月
+this year	今年
+all time	全部时间
+ago	前
+just a moment	请稍候
+seconds ago	秒前
+minutes ago	分钟前
+hours ago	小时前
+days ago	天前
+less than a minute	不到 1 分钟
+about a minute	约 1 分钟
+remaining time	剩余时间
+estimated time	预计时间
+elapsed time	已用时间
+confirm exit	确认退出
+confirm delete	确认删除
+confirm overwrite	确认覆盖
+confirm cancel	确认取消
+edit text	编辑文本
+edit name	编辑名称
+view source	查看源码
+copy text	复制文本
+paste text	粘贴文本
+select text	选择文本
+clear text	清空文本
+search text	搜索文本
+search history	搜索历史
+clear search history	清除搜索历史
+recent files	最近文件
+recent folders	最近目录
+pinned	已置顶
+favorites list	收藏列表
+bookmarks list	书签列表
+trash bin	回收站
+auto clean	自动清理
+never expire	永不过期
+1 week	1 周
+2 weeks	2 周
+1 month	1 个月
+enable feature	启用功能
+disable feature	禁用功能
+experimental feature	实验性功能
+restart needed	需要重启生效
+update available	有新版本可用
+update now	立即更新
+remind me later	稍后提醒
+skip this version	跳过此版本
+downloading update	正在下载更新
+installing update	正在安装更新
+release notes	发行说明
+acknowledgements	致谢
+third party libraries	第三方开源库
+feedback submitted	感谢你的反馈
+send feedback	发送反馈
+rate app	评价应用
+join community	加入社区
+dark	深色
+light	浅色
+system default	跟随系统
+oled black	纯黑 AMOLED
+enable animations	开启动画
+reduce motion	减弱动态效果
+compact mode	紧凑模式
+comfortable mode	舒适模式
+large	大
+extra large	超大
+small	小
+tiny	极小
+normal	标准
+bold text	粗体文字
+high contrast	高对比度
+accessibility service	无障碍服务
+battery usage	电池使用情况
+unrestricted	无限制
+optimized	已优化
+restricted	受限
+background activity	后台活动
+notifications enabled	已开启通知
+notifications disabled	已关闭通知
+vibrate only	仅震动
+silent	静音
+ring	响铃
+do not disturb mode	勿扰模式
+location access	位置权限
+precise location	精确位置
+approximate location	大致位置
+camera access	相机权限
+microphone access	麦克风权限
+photos and videos	照片和视频
+music and audio	音乐和音频
+install unknown apps	安装未知应用
+display over other apps	显示在其他应用上层
+modify system settings	修改系统设置
+usage access	使用情况访问权限
+notification access	通知使用权
+manage all files	管理所有文件
+ignore battery optimizations	忽略电池优化
+copied path	已复制路径
+copied filename	已复制文件名
+file details	文件详情
+folder details	文件夹详情
+archive details	压缩包详情
+compression ratio	压缩率
+uncompressed size	原始大小
+compressed size	压缩后大小
+total files	文件总数
+total folders	文件夹总数
+items count	项目数
+create zip	创建 ZIP 压缩包
+create 7z	创建 7Z 压缩包
+create tar	创建 TAR 归档
+extract archive	解压压缩包
+open archive	打开压缩包
+add files	添加文件
+remove selected	移除所选
+delete selected	删除所选
+copy selected	复制所选
+move selected	移动所选
+share selected	分享所选
+compress selected	压缩所选
+extract selected	解压所选
+invert	反选
+select range	范围选择
+exit selection	退出选择
+new text file	新建文本文件
+save changes	保存更改
+discard edits	放弃编辑
+encoding utf-8	UTF-8 编码
+line ending	换行符
+font family	字体样式
+syntax highlighting	语法高亮
+auto indent	自动缩进
+show line numbers	显示行号
+word count	字数统计
+insert timestamp	插入时间戳
+format code	格式化代码
+pretty print	美化排版
+minify	压缩一行
+json valid	JSON 格式有效
+json invalid	JSON 语法错误
+xml valid	XML 格式有效
+xml invalid	XML 语法错误
+convert case	大小写转换
+uppercase	全大写
+lowercase	全小写
+title case	首字母大写
+sort lines	行排序
+remove duplicate lines	去除重复行
+remove empty lines	删除空行
+trim whitespace	去除首尾空白
+url encode	URL 编码
+url decode	URL 解码
+base64 encode	Base64 编码
+base64 decode	Base64 解码
+calculate hash	计算校验和
+copy md5	复制 MD5
+copy sha1	复制 SHA-1
+copy sha256	复制 SHA-256
+matches found	处匹配
+no matches found	未找到匹配项
+replaced	已替换
+undo successful	已撤销
+nothing to undo	无可撤销操作
+nothing to redo	无可重做操作
+plugin installed	插件已安装
+plugin uninstalled	插件已卸载
+plugin enabled	插件已启用
+plugin disabled	插件已禁用
+import plugin	导入插件
+export plugin	导出插件
+plugin repository	插件仓库
+add repository	添加仓库
+refresh repository	刷新仓库
+installed plugins	已安装插件
+offline dictionary	离线词库
+online translator	在线翻译
+ai assistant	AI 助手
+translate all	翻译全部
+translate selected	翻译所选
+skip translated	跳过已翻译
+untranslated	未翻译
+translated	已翻译
+clear translation	清空译文
+original text	原文
+translated text	译文
+apply changes	应用更改
+save and exit	保存并退出
+build successful	构建成功
+build failed	构建失败
+compiling	正在编译…
+signing	正在签名…
+signed successfully	签名成功
+signing failed	签名失败
+installation successful	安装成功
+installation failed	安装失败
+uninstallation complete	卸载完成
+open app	打开应用
+launching	正在启动…
+ready	就绪
+busy	忙碌中
+idle	空闲
+done!	完成！
+success!	成功！
+error!	错误！
+warning!	警告！
+yes!	是！

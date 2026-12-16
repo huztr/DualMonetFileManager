@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "repoName": "DualMonet 插件库",
+  "description": "双栏莫奈文件管理器独立插件仓库（离线词典翻译、在线翻译引擎与 AI 编码辅助）。",
+  "updatedAt": "2026-12-14",
+  "plugins": [
+    {
+      "id": "local-fast-translate",
+      "name": "本地高速翻译（离线）",
+      "version": "2.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "LOCAL_FAST_OFFLINE",
+      "description": "1560+ 条精选 Android UI / 游戏 / 逆向英汉双向词库 + 40 组常见界面句式引擎，零网络延迟（毫秒级批量），优先复用用户自定义字典。",
+      "requiresNetwork": false,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/local-fast-translate.dmplugin"
+    },
+    {
+      "id": "microsoft-edge-translate",
+      "name": "微软 Edge 翻译（免Key）",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "MICROSOFT_EDGE_FREE",
+      "description": "微软 Edge 官方翻译接口，免 API Key、国内可直连，支持 25 条原生批量 + 4 路并发 + 占位符保护与自动重试。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/microsoft-edge-translate.dmplugin.json"
+    },
+    {
+      "id": "google-translate-cn",
+      "name": "谷歌翻译CN",
+      "version": "1.1.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "GOOGLE_TRANSLATE_CN",
+      "description": "谷歌免费翻译接口，免 API Key，支持 18 条分块 + 4 路并发 + 占位符保护、自动重试与结果缓存（国内网络可自填镜像地址）。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/google-translate-cn.dmplugin.json"
+    },
+    {
+      "id": "siliconflow-qwen",
+      "name": "硅基流动 Qwen 翻译 / AI",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "OPENAI_COMPATIBLE",
+      "description": "国内直连高速 Qwen 批翻与 AI 助手（15 条分块并发 + 自动注入字典术语，需填入硅基流动 API Key）。",
+      "requiresNetwork": true,
+      "requiresApiKey": true,
+      "downloadUrl": "plugins/siliconflow-qwen.dmplugin.json"
+    },
+    {
+      "id": "ollama-local-ai",
+      "name": "Ollama 本地大模型翻译",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "OPENAI_COMPATIBLE",
+      "description": "连接本机或局域网 Ollama 服务实现免 Key 隐私 AI 批量翻译（可按需修改局域网 IP 与模型名）。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/ollama-local-ai.dmplugin.json"
+    },
+    {
+      "id": "mymemory-free",
+      "name": "MyMemory 免费翻译（备用）",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "CUSTOM_HTTP_TRANSLATE",
+      "description": "免费开源在线翻译备用源（免 API Key，使用时建议将来源语言选为具体语种如英语，自动支持占位符保护）。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/mymemory-free.dmplugin.json"
+    },
+    {
+      "id": "deepseek-ai",
+      "name": "DeepSeek AI / 翻译",
+      "version": "1.1.0",
+      "author": "DualMonet",
+      "category": "AI_ASSISTANT",
+      "protocol": "OPENAI_COMPATIBLE",
+      "description": "DeepSeek Chat（同时支持编码器 AI 辅助与 15 条分块批翻，自动注入字典术语与失败重试，安装后请填入 API Key）。",
+      "requiresNetwork": true,
+      "requiresApiKey": true,
+      "downloadUrl": "plugins/deepseek-ai.dmplugin.json"
+    },
+    {
+      "id": "openai-compatible",
+      "name": "OpenAI / 兼容中转",
+      "version": "1.1.0",
+      "author": "DualMonet",
+      "category": "AI_ASSISTANT",
+      "protocol": "OPENAI_COMPATIBLE",
+      "description": "支持 OpenAI 官方、One-API、New-API、硅基流动与本地 Ollama（自动术语注入、结果缓存与重试，填域名或完整路径均可）。",
+      "requiresNetwork": true,
+      "requiresApiKey": true,
+      "downloadUrl": "plugins/openai-compatible.dmplugin.json"
+    },
+    {
+      "id": "gemini-ai",
+      "name": "Gemini（OpenAI 兼容）",
+      "version": "1.1.0",
+      "author": "DualMonet",
+      "category": "AI_ASSISTANT",
+      "protocol": "OPENAI_COMPATIBLE",
+      "description": "Google Gemini OpenAI 兼容端点，长上下文代码解析、逆向与批量翻译（自动注入字典术语与失败重试，安装后请填入 API Key）。",
+      "requiresNetwork": true,
+      "requiresApiKey": true,
+      "downloadUrl": "plugins/gemini-ai.dmplugin.json"
+    },
+    {
+      "id": "deepl-api",
+      "name": "DeepL 翻译 API",
+      "version": "1.1.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "DEEPL_API",
+      "description": "DeepL 官方 REST API（25 条/次原生批量提交 + 占位符保护与自动重试，安装后请填入 Auth Key）。",
+      "requiresNetwork": true,
+      "requiresApiKey": true,
+      "downloadUrl": "plugins/deepl-api.dmplugin.json"
+    },
+    {
+      "id": "custom-http-translate",
+      "name": "自定义 HTTP 翻译模板",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "TRANSLATION",
+      "protocol": "CUSTOM_HTTP_TRANSLATE",
+      "description": "自由配置 URL、请求头、请求体模板（{{text_json}}/{{source}}/{{target}}）与 JSON 提取路径。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/custom-http-translate.dmplugin.json"
+    },
+    {
+      "id": "custom-http-ai",
+      "name": "自定义 HTTP AI 模板",
+      "version": "1.0.0",
+      "author": "DualMonet",
+      "category": "AI_ASSISTANT",
+      "protocol": "CUSTOM_HTTP_AI",
+      "description": "自由配置 URL、请求头、请求体模板（{{prompt_json}}/{{code_json}}）与 JSON 提取路径。",
+      "requiresNetwork": true,
+      "requiresApiKey": false,
+      "downloadUrl": "plugins/custom-http-ai.dmplugin.json"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "local-fast-translate",
+  "name": "本地高速翻译（离线）",
+  "version": "2.0.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "LOCAL_FAST_OFFLINE",
+  "description": "1560+ 条精选 Android UI / 游戏 / 逆向英汉双向词库 + 40 组常见界面句式引擎，零网络延迟（毫秒级批量），优先复用用户自定义字典。",
+  "lexiconPath": "dict.tsv",
+  "enabled": true
+}

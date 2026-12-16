@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="双栏莫奈文件界面特性总览">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132119"/>
+      <stop offset="100%" stop-color="#0D1611"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A2D0AB"/>
+      <stop offset="100%" stop-color="#5B8F69"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Container -->
+  <rect width="1200" height="410" rx="20" fill="#0B130E"/>
+
+  <!-- Card 1: Dual-Pane & Multi-Select Filter -->
+  <g transform="translate(20, 20)">
+    <rect width="374" height="370" rx="18" fill="url(#cardBg)" stroke="#A2D0AB" stroke-opacity="0.24" stroke-width="1.2"/>
+    <rect x="20" y="18" width="96" height="22" rx="11" fill="#233C2E"/>
+    <text x="33" y="33" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11" font-weight="600">01 · 双栏与过滤</text>
+    <text x="20" y="64" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="700">双栏操控 · 多选分类 · 应用角标</text>
+    <text x="20" y="86" fill="#8FB098" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12">Android/data 自动识别应用图标，解压完成自动定位闪烁</text>
+
+    <!-- Mock Phone Screen 1 -->
+    <rect x="20" y="102" width="334" height="248" rx="14" fill="#0E1812" stroke="#A2D0AB" stroke-opacity="0.18"/>
+    <!-- Filter bar -->
+    <rect x="30" y="112" width="44" height="20" rx="10" fill="#1A2D22"/>
+    <text x="41" y="125" fill="#8BA893" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">全部</text>
+    <rect x="80" y="112" width="58" height="20" rx="10" fill="#2E543D" stroke="#A2D0AB" stroke-opacity="0.6"/>
+    <text x="90" y="125" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10" font-weight="600">视频 ✓</text>
+    <rect x="144" y="112" width="58" height="20" rx="10" fill="#2E543D" stroke="#A2D0AB" stroke-opacity="0.6"/>
+    <text x="154" y="125" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10" font-weight="600">图片 ✓</text>
+    <rect x="208" y="112" width="56" height="20" rx="10" fill="#1A2D22"/>
+    <text x="220" y="125" fill="#8BA893" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">安装包</text>
+    <rect x="270" y="112" width="56" height="20" rx="10" fill="#1A2D22"/>
+    <text x="282" y="125" fill="#8BA893" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">压缩包</text>
+
+    <!-- Left & Right columns -->
+    <rect x="30" y="140" width="153" height="198" rx="10" fill="#132219"/>
+    <text x="40" y="156" fill="#A2D0AB" font-family="monospace" font-size="10">/Android/data</text>
+    <!-- App folder rows with mini badge -->
+    <rect x="38" y="164" width="137" height="36" rx="8" fill="#1B3024"/>
+    <rect x="46" y="172" width="20" height="20" rx="5" fill="#A2D0AB"/>
+    <circle cx="64" cy="190" r="5" fill="#29B6F6" stroke="#1B3024" stroke-width="1.5"/>
+    <text x="74" y="180" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10.5" font-weight="600">com.tencent.mm</text>
+    <text x="74" y="193" fill="#84A88D" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="9">微信 · 文件夹</text>
+
+    <rect x="38" y="206" width="137" height="36" rx="8" fill="#182B20"/>
+    <rect x="46" y="214" width="20" height="20" rx="5" fill="#88BA94"/>
+    <circle cx="64" cy="232" r="5" fill="#FF7043" stroke="#182B20" stroke-width="1.5"/>
+    <text x="74" y="222" fill="#D1E8D5" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10.5">tv.danmaku.bili</text>
+    <text x="74" y="235" fill="#84A88D" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="9">哔哩哔哩 · 文件夹</text>
+
+    <!-- Highlighted located row -->
+    <rect x="38" y="248" width="137" height="36" rx="8" fill="#294D38" stroke="#A2D0AB" stroke-width="1.2"/>
+    <rect x="46" y="256" width="20" height="20" rx="5" fill="#D1E8D5"/>
+    <text x="74" y="264" fill="#FFFFFF" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10.5" font-weight="700">Monet File</text>
+    <text x="74" y="277" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="9">已定位 · 闪烁高亮</text>
+
+    <rect x="38" y="290" width="137" height="36" rx="8" fill="#182B20"/>
+    <rect x="46" y="298" width="20" height="20" rx="5" fill="#6F9A79"/>
+    <text x="74" y="306" fill="#C4DFCA" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10.5">Download</text>
+    <text x="74" y="319" fill="#84A88D" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="9">148 项 · 2.4 GB</text>
+
+    <!-- Right column -->
+    <rect x="191" y="140" width="153" height="198" rx="10" fill="#132219"/>
+    <text x="201" y="156" fill="#A2D0AB" font-family="monospace" font-size="10">/DCIM/Camera</text>
+    <rect x="199" y="164" width="137" height="36" rx="8" fill="#1B3024"/>
+    <rect x="207" y="172" width="20" height="20" rx="5" fill="#4DB6AC"/>
+    <text x="235" y="180" fill="#ECF6EE" font-family="monospace" font-size="10">IMG_2026.jpg</text>
+    <text x="235" y="193" fill="#84A88D" font-family="'Segoe UI', sans-serif" font-size="9">3.8 MB · EXIF</text>
+
+    <rect x="199" y="206" width="137" height="36" rx="8" fill="#182B20"/>
+    <rect x="207" y="214" width="20" height="20" rx="5" fill="#7986CB"/>
+    <text x="235" y="222" fill="#D1E8D5" font-family="monospace" font-size="10">clip_hdr.mp4</text>
+    <text x="235" y="235" fill="#84A88D" font-family="'Segoe UI', sans-serif" font-size="9">48.2 MB · Media3</text>
+
+    <rect x="199" y="248" width="137" height="36" rx="8" fill="#182B20"/>
+    <rect x="207" y="256" width="20" height="20" rx="5" fill="#AED581"/>
+    <text x="235" y="264" fill="#D1E8D5" font-family="monospace" font-size="10">ost_lossless.flac</text>
+    <text x="235" y="277" fill="#84A88D" font-family="'Segoe UI', sans-serif" font-size="9">26.5 MB · 可分享</text>
+
+    <rect x="199" y="290" width="137" height="36" rx="8" fill="#182B20"/>
+    <rect x="207" y="298" width="20" height="20" rx="5" fill="#FFB74D"/>
+    <text x="235" y="306" fill="#C4DFCA" font-family="monospace" font-size="10">backup_v2.7z</text>
+    <text x="235" y="319" fill="#84A88D" font-family="'Segoe UI', sans-serif" font-size="9">AES 加密直览</text>
+  </g>
+
+  <!-- Card 2: APK Reverse Suite & Privileged Install -->
+  <g transform="translate(413, 20)">
+    <rect width="374" height="370" rx="18" fill="url(#cardBg)" stroke="#A2D0AB" stroke-opacity="0.24" stroke-width="1.2"/>
+    <rect x="20" y="18" width="110" height="22" rx="11" fill="#233C2E"/>
+    <text x="32" y="33" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11" font-weight="600">02 · 逆向与特权</text>
+    <text x="20" y="64" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="700">APK 深度检视 · 静默安装</text>
+    <text x="20" y="86" fill="#8FB098" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12">Dhizuku / Shizuku 双模安装 + ARSC / DEX / Smali 编辑</text>
+
+    <!-- Mock APK Inspector Card -->
+    <rect x="20" y="102" width="334" height="248" rx="14" fill="#0E1812" stroke="#A2D0AB" stroke-opacity="0.18"/>
+    <!-- Header -->
+    <rect x="34" y="116" width="44" height="44" rx="12" fill="#4F6354"/>
+    <rect x="42" y="124" width="12" height="28" rx="3" fill="#D1E8D5"/>
+    <rect x="58" y="124" width="12" height="28" rx="3" fill="#A2D0AB"/>
+    <text x="90" y="135" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="14" font-weight="700">TargetApp.apk</text>
+    <text x="90" y="153" fill="#8FB098" font-family="monospace" font-size="10.5">v2.4.1 (20401) · V1 + V2 + V3</text>
+    <rect x="278" y="122" width="62" height="20" rx="10" fill="#2A4A37"/>
+    <text x="291" y="135" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10" font-weight="600">未加固</text>
+
+    <!-- Install Mode Chips -->
+    <text x="34" y="182" fill="#9BB6A2" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11">安装通道选择</text>
+    <rect x="34" y="191" width="96" height="28" rx="14" fill="#2F5940" stroke="#A2D0AB" stroke-opacity="0.7"/>
+    <text x="58" y="209" fill="#ECF6EE" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Dhizuku</text>
+    <rect x="138" y="191" width="96" height="28" rx="14" fill="#192C21" stroke="#A2D0AB" stroke-opacity="0.3"/>
+    <text x="165" y="209" fill="#B7E4C0" font-family="'Segoe UI', sans-serif" font-size="11.5">Shizuku</text>
+    <rect x="242" y="191" width="98" height="28" rx="14" fill="#192C21" stroke="#A2D0AB" stroke-opacity="0.22"/>
+    <text x="262" y="209" fill="#8FB098" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11">系统安装器</text>
+
+    <!-- Reverse Engineering Tiles -->
+    <rect x="34" y="232" width="148" height="48" rx="10" fill="#15261D" stroke="#A2D0AB" stroke-opacity="0.2"/>
+    <text x="46" y="252" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">DEX / Smali 编辑器</text>
+    <text x="46" y="269" fill="#84A88D" font-family="monospace" font-size="9.5">dexlib2 · 多 DEX 字符串</text>
+
+    <rect x="192" y="232" width="148" height="48" rx="10" fill="#15261D" stroke="#A2D0AB" stroke-opacity="0.2"/>
+    <text x="204" y="252" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">ARSC / AXML 翻译</text>
+    <text x="204" y="269" fill="#84A88D" font-family="monospace" font-size="9.5">ARSCLib · 资源词条编辑</text>
+
+    <rect x="34" y="288" width="148" height="48" rx="10" fill="#15261D" stroke="#A2D0AB" stroke-opacity="0.2"/>
+    <text x="46" y="308" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">APK 重签名 / 合并</text>
+    <text x="46" y="325" fill="#84A88D" font-family="monospace" font-size="9.5">apksig · APKS / XAPK</text>
+
+    <rect x="192" y="288" width="148" height="48" rx="10" fill="#15261D" stroke="#A2D0AB" stroke-opacity="0.2"/>
+    <text x="204" y="308" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">Hex / SQLite / Diff</text>
+    <text x="204" y="325" fill="#84A88D" font-family="monospace" font-size="9.5">十六进制 · 数据库 · 对比</text>
+  </g>
+
+  <!-- Card 3: Standalone Plugin Ecosystem & Lean Build -->
+  <g transform="translate(806, 20)">
+    <rect width="374" height="370" rx="18" fill="url(#cardBg)" stroke="#A2D0AB" stroke-opacity="0.24" stroke-width="1.2"/>
+    <rect x="20" y="18" width="110" height="22" rx="11" fill="#233C2E"/>
+    <text x="32" y="33" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11" font-weight="600">03 · 插件与纯净</text>
+    <text x="20" y="64" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="700">独立插件仓库 · 零捆绑</text>
+    <text x="20" y="86" fill="#8FB098" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12">主程序仅 3.49 MB，12 款离线/在线/AI 插件按需订阅</text>
+
+    <!-- Mock Plugin Repo List -->
+    <rect x="20" y="102" width="334" height="248" rx="14" fill="#0E1812" stroke="#A2D0AB" stroke-opacity="0.18"/>
+    <rect x="34" y="114" width="306" height="26" rx="8" fill="#17291F"/>
+    <text x="44" y="131" fill="#A2D0AB" font-family="monospace" font-size="9.5">raw.githubusercontent.com/.../plugin-repo/index.json</text>
+
+    <!-- Plugin rows -->
+    <rect x="34" y="148" width="306" height="42" rx="10" fill="#1A2E22" stroke="#A2D0AB" stroke-opacity="0.35"/>
+    <text x="46" y="166" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="700">本地高速翻译（离线） v2.0.0</text>
+    <text x="46" y="182" fill="#8FB098" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">1,564 条 UI/逆向词库 · 零网络毫秒级响应</text>
+    <rect x="282" y="159" width="48" height="20" rx="10" fill="#356147"/>
+    <text x="294" y="172" fill="#ECF6EE" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10" font-weight="600">免Key</text>
+
+    <rect x="34" y="198" width="306" height="42" rx="10" fill="#15251C"/>
+    <text x="46" y="216" fill="#D1E8D5" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">微软 Edge / 谷歌 CN / MyMemory</text>
+    <text x="46" y="232" fill="#84A88D" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">原生批量 + 4 路并发 + 占位符保护</text>
+    <rect x="282" y="209" width="48" height="20" rx="10" fill="#274634"/>
+    <text x="294" y="222" fill="#B7E4C0" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">在线</text>
+
+    <rect x="34" y="248" width="306" height="42" rx="10" fill="#15251C"/>
+    <text x="46" y="266" fill="#D1E8D5" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="12" font-weight="600">DeepSeek / Gemini / Qwen / Ollama</text>
+    <text x="46" y="282" fill="#84A88D" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="10">术语自动注入 · 长上下文代码分析与汉化</text>
+    <rect x="282" y="259" width="48" height="20" rx="10" fill="#274634"/>
+    <text x="299" y="272" fill="#B7E4C0" font-family="'Segoe UI', sans-serif" font-size="10">AI</text>
+
+    <!-- Bottom metric strip -->
+    <rect x="34" y="300" width="306" height="36" rx="10" fill="#182C21"/>
+    <rect x="44" y="314" width="110" height="8" rx="4" fill="url(#accentBar)"/>
+    <text x="166" y="322" fill="#D1E8D5" font-family="'Segoe UI', 'PingFang SC', sans-serif" font-size="11" font-weight="600">单 DEX 3.49 MB · 39/39 单测通过</text>
+  </g>
+</svg>

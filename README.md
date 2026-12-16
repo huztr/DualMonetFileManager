@@ -7,8 +7,8 @@
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%E2%80%9335)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203%20Monet-4F6354?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![APK Size](https://img.shields.io/badge/Release%20APK-3.49%20MB%20Single--DEX-2E7D32?style=flat-square)](https://github.com/huztr/DualMonetFileManager/releases)
-[![Release](https://img.shields.io/github/v/release/huztr/DualMonetFileManager?style=flat-square&color=4F6354&label=Release)](https://github.com/huztr/DualMonetFileManager/releases)
+[![APK Size](https://img.shields.io/badge/Release%20APK-3.49%20MB%20Single--DEX-2E7D32?style=flat-square)](https://github.com/huztr/DualMonetFileManager/releases/latest)
+[![Release](https://img.shields.io/github/v/release/huztr/DualMonetFileManager?style=flat-square&color=4F6354&label=Release)](https://github.com/huztr/DualMonetFileManager/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-A2D0AB?style=flat-square&labelColor=1B3624)](LICENSE)
 
 <p>
@@ -16,21 +16,27 @@
 </p>
 
 <p>
+  <a href="https://github.com/huztr/DualMonetFileManager/releases/latest"><b>⬇️ 下载最新 Release APK</b></a> ·
+  <a href="#-界面与特性一览">界面一览</a> ·
   <a href="#-核心特性">核心特性</a> ·
+  <a href="#-特权模式对比">特权模式</a> ·
   <a href="#-压缩包与-apk-逆向工具箱">逆向工具箱</a> ·
-  <a href="#-独立插件仓库">独立插件库</a> ·
-  <a href="#-项目架构">项目架构</a> ·
-  <a href="#-安装与本地构建">安装与构建</a> ·
-  <a href="#-开源致谢">致谢</a>
+  <a href="#-独立插件仓库">插件库</a> ·
+  <a href="#-安装与本地构建">构建</a> ·
+  <a href="CHANGELOG.md">更新日志</a>
 </p>
 
 </div>
 
 ---
 
-## ✨ 为什么选择双栏莫奈文件？
+## 🖼️ 界面与特性一览
 
-| 维度 | 说明 |
+<p align="center">
+  <img src="assets/showcase.svg" alt="双栏莫奈文件三大核心模块界面一览" width="100%"/>
+</p>
+
+| 维度 | 核心优势 |
 | :--- | :--- |
 | **极致轻量** | R8 深度裁剪 + 单 `classes.dex` 构建，全功能 Release APK 仅 **3.49 MB**，不预装任何臃肿插件或广告 SDK |
 | **原生莫奈美学** | 纯 Jetpack Compose + Material 3 动态取色（Dynamic Color），自适应深浅主题，流畅的 60/120Hz 列表滚动体验 |
@@ -53,9 +59,7 @@
 - **全盘分类与高级搜索**：基于 `MediaStore` 极速分类浏览，支持文件名/文本正文正则、大小写敏感、文件体积区间与修改时间范围检索。
 
 ### 🛡️ 2. 特权访问与系统应用管理
-- **Shizuku + Dhizuku 双模式共存**：
-  - 支持通过 **Shizuku** 读写受限系统与数据目录，并静默安装 APK / Split APKs。
-  - 支持通过 **Dhizuku**（Device Owner）高速静默安装应用，免系统确认弹窗。
+- **Shizuku + Dhizuku 双模式共存**：可同时启用，按场景分别使用 Shizuku 读写受限目录、Dhizuku 高速静默安装。
 - **SAF 零特权兼容**：无需 Root 或电脑调试，自动引导授予 `Android/data/<package>` 与 `Android/obb/<package>` 目录持久化访问权限。
 - **已安装应用面板**：半屏/全屏平滑切换查看应用包名、版本、签名与路径；支持一键提取单 `.apk` 或自动打包 `.apks` 到 `/storage/emulated/0/Monet File` 并询问是否定位。
 
@@ -66,6 +70,17 @@
 | **音视频播放器** | 基于 `AndroidX Media3 ExoPlayer`，支持倍速播放、关键帧拖拽预览、专辑封面识别、播放队列与音频直享 |
 | **代码 / 文本编辑器** | 行号显示、多字符编码重载、语法高亮辅助、搜索替换、双文件 Diff 差异对比 |
 | **专有格式查看器** | 十六进制（Hex）查看器、SQLite 数据库表浏览器、TTF/OTF 字体预览、本地 HTML / SVG 预览 |
+
+---
+
+## 🔐 特权模式对比
+
+| 能力 | 普通模式 | SAF 授权 | Shizuku | Dhizuku |
+| :--- | :---: | :---: | :---: | :---: |
+| 常规内部存储读写 & 压缩包/逆向 | ✅ | ✅ | ✅ | ✅ |
+| `Android/data` 与 `Android/obb` 目录访问 | 仅限低版本 | ✅（按包授权） | ✅（全局免弹窗） | ⚠️ 需配合 SAF/Shizuku |
+| APK / Split APKs 静默免确认安装 | ❌（系统弹窗） | ❌（系统弹窗） | ✅ | ✅（Device Owner 极速） |
+| 是否需要 Root | 否 | 否 | 否（无线调试即可） | 否（ADB 一次性激活） |
 
 ---
 
@@ -167,7 +182,10 @@ DualMonetFileManager/
 │       │   └── audio/                  # Media3 后台音频播放控制器
 │       └── test/                       # 39 项核心引擎 JVM 单元测试（CoreEnginesTest）
 ├── plugin-repo/                        # 独立插件仓库（12 款插件 + index.json + pack.ps1）
-├── assets/                             # 项目展示资源（banner.svg）
+├── assets/                             # 项目展示资源（banner.svg / showcase.svg）
+├── .github/                            # GitHub Actions CI 工作流与 Issue 模板
+├── CHANGELOG.md                        # 版本更新日志
+├── CONTRIBUTING.md                     # 贡献与插件开发指南
 ├── LICENSE                             # MIT 开源协议
 └── README.md                           # 项目说明文档
 ```
@@ -179,7 +197,7 @@ DualMonetFileManager/
 ## 📥 安装与本地构建
 
 ### 直接下载安装包
-前往 [**GitHub Releases**](https://github.com/huztr/DualMonetFileManager/releases) 下载最新签名版 Release APK（`v1.0.24`，**3.49 MB**，支持 Android 8.0+）。
+前往 [**GitHub Releases**](https://github.com/huztr/DualMonetFileManager/releases/latest) 下载最新签名版 Release APK（`v1.0.24`，**3.49 MB**，支持 Android 8.0+）。
 
 ### 从源码构建
 
@@ -209,9 +227,28 @@ $env:JAVA_HOME='D:\jdk-21'
 
 ---
 
-## 🙏 开源致谢
+## ❓ 常见问题（FAQ）
 
-本项目的实现离不开以下优秀的开源社区作品：
+<details>
+<summary><b>为什么安装包只有 3.49 MB，翻译插件在哪里？</b></summary>
+<p>为保持主程序纯净轻量、避免无用词库和网络依赖占用空间，所有翻译与 AI 插件均独立托管于 <code>plugin-repo/</code>。可在 App 左侧抽屉 <b>工具 → 插件 → 插件仓库</b> 添加本仓库的 <code>index.json</code> 订阅地址按需安装。</p>
+</details>
+
+<details>
+<summary><b>Shizuku 和 Dhizuku 可以同时开启吗？</b></summary>
+<p>可以共存。推荐在日常文件管理中使用 Shizuku 访问 <code>Android/data</code>，在安装应用时根据偏好选择 Dhizuku 或 Shizuku 静默安装。</p>
+</details>
+
+<details>
+<summary><b>没有 Root 也能访问 Android/data 吗？</b></summary>
+<p>可以。支持免 Root 的 SAF 分包授权，也支持通过系统无线调试激活 Shizuku 后全局访问。</p>
+</details>
+
+---
+
+## 🙏 开源致谢 & 参与贡献
+
+欢迎阅读 [**贡献指南（CONTRIBUTING.md）**](CONTRIBUTING.md) 与 [**更新日志（CHANGELOG.md）**](CHANGELOG.md)。本项目的实现离不开以下优秀的开源组件：
 
 - [REAndroid/ARSCLib](https://github.com/REAndroid/ARSCLib) (`Apache-2.0`) — 二进制 XML 与 ARSC 资源解析编辑
 - [google/smali (dexlib2)](https://github.com/google/smali) (`BSD-3-Clause`) — DEX / Smali 读写与反编译

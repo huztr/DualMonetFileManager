@@ -1,0 +1,11 @@
+{
+  "id": "deepl-api",
+  "name": "DeepL 翻译 API",
+  "version": "1.1.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "DEEPL_API",
+  "description": "DeepL 官方 REST API（25 条/次原生批量提交 + 占位符保护与自动重试，安装后请填入 Auth Key）。",
+  "endpointUrl": "https://api-free.deepl.com/v2/translate",
+  "enabled": true
+}

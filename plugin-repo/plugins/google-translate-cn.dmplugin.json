@@ -1,0 +1,11 @@
+{
+  "id": "google-translate-cn",
+  "name": "谷歌翻译CN",
+  "version": "1.1.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "GOOGLE_TRANSLATE_CN",
+  "description": "谷歌免费翻译接口，免 API Key，支持 18 条分块 + 4 路并发 + 占位符保护、自动重试与结果缓存（国内网络可自填镜像地址）。",
+  "endpointUrl": "https://translate.googleapis.com/translate_a/single",
+  "enabled": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "custom-http-translate",
+  "name": "自定义 HTTP 翻译模板",
+  "version": "1.0.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "CUSTOM_HTTP_TRANSLATE",
+  "description": "自定义第三方 HTTP 翻译服务（自动 4 路并发）。",
+  "endpointUrl": "https://example.com/translate",
+  "httpMethod": "POST",
+  "extraHeadersJson": "{\"Content-Type\":\"application/json; charset=UTF-8\"}",
+  "requestBodyTemplate": "{\"q\":{{text_json}},\"source\":\"{{source}}\",\"target\":\"{{target}}\"}",
+  "responseJsonPath": "translatedText",
+  "enabled": true
+}

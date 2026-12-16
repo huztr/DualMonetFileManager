@@ -1,0 +1,15 @@
+{
+  "id": "custom-http-ai",
+  "name": "自定义 HTTP AI 模板",
+  "version": "1.0.0",
+  "author": "DualMonet",
+  "category": "AI_ASSISTANT",
+  "protocol": "CUSTOM_HTTP_AI",
+  "description": "自定义第三方 HTTP AI 服务。",
+  "endpointUrl": "https://example.com/ai/chat",
+  "httpMethod": "POST",
+  "extraHeadersJson": "{\"Content-Type\":\"application/json; charset=UTF-8\"}",
+  "requestBodyTemplate": "{\"prompt\":{{prompt_json}},\"code\":{{code_json}}}",
+  "responseJsonPath": "reply",
+  "enabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "microsoft-edge-translate",
+  "name": "微软 Edge 翻译（免Key）",
+  "version": "1.0.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "MICROSOFT_EDGE_FREE",
+  "description": "微软 Edge 官方翻译接口，免 API Key、国内可直连，支持 25 条原生批量 + 4 路并发 + 占位符保护与自动重试。",
+  "endpointUrl": "",
+  "enabled": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "openai-compatible",
+  "name": "OpenAI / 兼容中转",
+  "version": "1.1.0",
+  "author": "DualMonet",
+  "category": "AI_ASSISTANT",
+  "protocol": "OPENAI_COMPATIBLE",
+  "description": "支持 OpenAI 官方、One-API、New-API、硅基流动与本地 Ollama（自动术语注入、结果缓存与重试，填域名或完整路径均可）。",
+  "endpointUrl": "https://api.openai.com/v1/chat/completions",
+  "model": "gpt-4o-mini",
+  "systemPrompt": "你是一个专业的 Android 开发与软件本地化翻译助手，译文地道简洁。",
+  "enabled": true
+}

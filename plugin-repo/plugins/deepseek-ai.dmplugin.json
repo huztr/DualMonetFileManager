@@ -1,0 +1,13 @@
+{
+  "id": "deepseek-ai",
+  "name": "DeepSeek AI / 翻译",
+  "version": "1.1.0",
+  "author": "DualMonet",
+  "category": "AI_ASSISTANT",
+  "protocol": "OPENAI_COMPATIBLE",
+  "description": "DeepSeek Chat（同时支持编码器 AI 辅助与 15 条分块批翻，自动注入字典术语与失败重试，安装后请填入 API Key）。",
+  "endpointUrl": "https://api.deepseek.com/v1/chat/completions",
+  "model": "deepseek-chat",
+  "systemPrompt": "你是一个专业的 Android 逆向与本地化翻译助手，译文简洁地道并严格保留全部占位符与代码结构。",
+  "enabled": true
+}

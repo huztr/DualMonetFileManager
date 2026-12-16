@@ -1,0 +1,13 @@
+{
+  "id": "ollama-local-ai",
+  "name": "Ollama 本地大模型翻译",
+  "version": "1.0.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "OPENAI_COMPATIBLE",
+  "description": "连接本机或局域网 Ollama 服务实现免 Key 隐私 AI 批量翻译（可按需修改局域网 IP 与模型名）。",
+  "endpointUrl": "http://127.0.0.1:11434/v1/chat/completions",
+  "model": "qwen2.5:7b",
+  "systemPrompt": "译文自然简洁，符合中文软件界面习惯，保留全部占位符与标签。",
+  "enabled": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "siliconflow-qwen",
+  "name": "硅基流动 Qwen 翻译 / AI",
+  "version": "1.0.0",
+  "author": "DualMonet",
+  "category": "TRANSLATION",
+  "protocol": "OPENAI_COMPATIBLE",
+  "description": "国内直连高速 Qwen 批翻与 AI 助手（15 条分块并发 + 自动注入字典术语，需填入硅基流动 API Key）。",
+  "endpointUrl": "https://api.siliconflow.cn/v1/chat/completions",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "systemPrompt": "译文简洁地道，符合中文 Android 应用界面习惯；保留所有占位符、品牌名与专有术语。",
+  "enabled": true
+}
